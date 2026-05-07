@@ -18,4 +18,11 @@ Here are some ideas to get you started:
 ### Welcome to my profile
 <hr>
 
+> <h2> 누구인가?</h2> <br>
+> 세명컴퓨터 고등학교에 재학중인 고등학생입니다.
+> <h2> 할줄 아는것들...</h2> <br>
+> C++, HTML, (특히) Python을 배우고 있습니다.
+
+<hr>
+<a href="mailto:ggpp45454@gmail.com"><strong>이메일...</strong></a> | 디스코드 프로필... <b>@yuljasch</b>
 
