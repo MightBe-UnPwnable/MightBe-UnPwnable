@@ -25,4 +25,10 @@ Here are some ideas to get you started:
 
 <hr>
 <a href="mailto:ggpp45454@gmail.com"><strong>이메일...</strong></a> | 디스코드 프로필... <b>@yuljasch</b>
+<hr>
+<div class="image-container">
+  <img src="https://stylrtechnologies.com/images/piracy.gif" alt="Desc">
+  <img src="https://stylrtechnologies.com/images/blockads.gif" alt="Desc">
+  <img src="https://stylrtechnologies.com/images/2020SUCKS.png" alt="Desc">
+</div>
 
